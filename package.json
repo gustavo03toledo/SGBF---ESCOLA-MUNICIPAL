@@ -1,0 +1,17 @@
+{
+  "name": "sgbf-escola-municipal",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Sistema de conferencia de frequencia do Bolsa Familia em Google Apps Script.",
+  "scripts": {
+    "clasp:login": "clasp login",
+    "clasp:user": "clasp show-authorized-user",
+    "clasp:status": "clasp status",
+    "clasp:push": "clasp push",
+    "clasp:version": "clasp version \"Conferencia Bolsa Familia\"",
+    "clasp:deploy": "clasp deploy -d \"Conferencia Bolsa Familia\""
+  },
+  "devDependencies": {
+    "@google/clasp": "^3.0.6-alpha"
+  }
+}

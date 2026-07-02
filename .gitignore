@@ -1,0 +1,40 @@
+# Credenciais e configuracoes locais
+.clasp.json
+oauth-clasp.json
+*.credentials.json
+*.secret.json
+.env
+.env.*
+
+# Contexto interno de desenvolvimento
+CONTEXT.MD
+.agents/
+.codex/
+
+# Amostras e dados sensiveis
+amostras/
+*.pdf
+*.xlsx
+*.xls
+*.csv
+
+# Scripts locais de envio/instalacao com IDs pessoais
+scripts/
+
+# Documentacao operacional interna
+docs/*
+!docs/RELATORIO_PORTFOLIO_SISTEMA_BOLSA_FAMILIA.md
+
+# Relatorios internos da raiz
+RELATORIO_MVP2.md
+PLANO_DE_ACAO_MVPS.md
+
+# Arquivos temporarios
+*.log
+*.tmp
+*.bak
+~$*
+
+# Dependencias/cache locais
+node_modules/
+.npm/
